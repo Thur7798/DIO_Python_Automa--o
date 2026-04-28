@@ -1,0 +1,5 @@
+print("Número inteiro: ", 1 + 10)
+print("Número com ponto flutuante: ", 1.5+3.9)
+print("Boolean:", True)
+print("Boolean:", False)
+print("String: Python")
